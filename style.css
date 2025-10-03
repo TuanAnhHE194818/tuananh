@@ -1,0 +1,52 @@
+/* Nội dung */
+.content {
+  font-family: Arial, sans-serif;   /* đổi họ phông chữ */
+  font-size: 18px;                  /* đổi kích thước chữ */
+}
+
+/* Tiêu đề (header) */
+header {
+  background-color: lightblue;      /* đổi màu nền */
+  padding: 20px;
+}
+
+/* Nav */
+nav {
+  background-color: #333;           /* đổi màu nền */
+  color: white;
+  padding: 10px;
+}
+
+/* Main */
+main {
+  background-color: #f4f4f4;        /* đổi màu nền */
+  font-size: 16px;                  /* đổi kích thước chữ */
+  padding: 20px;
+}
+
+/* Footer */
+footer {
+  background-color: #222;           /* đổi màu nền */
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* li */
+li {
+  display: inline-block;            /* thay đổi hiển thị */
+  width: 100px;                     /* thay đổi chiều rộng */
+  text-align: center;
+}
+
+/* h1 */
+h1 {
+  text-align: center;               /* căn giữa */
+  font-family: Georgia, serif;      /* đổi họ phông chữ */
+  color: darkblue;                  /* đổi màu chữ */
+}
+
+/* p */
+p {
+  line-height: 1.6;                 /* đổi chiều cao dòng */
+}
